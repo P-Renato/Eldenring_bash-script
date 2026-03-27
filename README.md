@@ -39,10 +39,9 @@ This script provides a lightweight RPG-style experience in the terminal. Players
 1. Download the script to your local machine:
 ```bash
 curl -O https://your-repo-url/elden-ring-battle.sh
-# or manually create the file with the script contents
+```
 
-
-## Credits & Attribution
+# Credits & Attribution
 
 This script was built by following **NetworkChuck's** YouTube tutorial on Bash scripting. NetworkChuck is a popular tech educator who creates engaging content on cybersecurity, Linux, and IT certifications.
 
