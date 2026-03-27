@@ -40,3 +40,20 @@ This script provides a lightweight RPG-style experience in the terminal. Players
 ```bash
 curl -O https://your-repo-url/elden-ring-battle.sh
 # or manually create the file with the script contents
+
+
+## Credits & Attribution
+
+This script was built by following **NetworkChuck's** YouTube tutorial on Bash scripting. NetworkChuck is a popular tech educator who creates engaging content on cybersecurity, Linux, and IT certifications.
+
+**Original Tutorial**: [Link to NetworkChuck's Bash Scripting Tutorial]
+
+This script is part of a learning exercise demonstrating:
+- Bash scripting fundamentals
+- Interactive terminal applications
+- Random number generation in Bash
+- Conditional logic and user input handling
+
+**NetworkChuck's Channel**: [https://www.youtube.com/@NetworkChuck](https://www.youtube.com/@NetworkChuck)
+
+**Disclaimer**: This script was created for educational purposes while following along with the tutorial. All credit for the original concept and teaching goes to NetworkChuck.
